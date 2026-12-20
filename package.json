@@ -5,15 +5,18 @@
     "expo-crypto": "~58.0.9",
     "expo-sqlite": "~58.0.19",
     "react": "19.3.0",
+    "react-dom": "^19.3.0",
     "react-native": "0.88.2",
-    "react-native-safe-area-context": "~5.11.1"
+    "react-native-safe-area-context": "~5.11.1",
+    "react-native-web": "^0.22.0"
   },
   "name": "rounds",
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
     "start": "expo start",
-    "test": "node --test store.test.js"
+    "test": "node --test store.test.js",
+    "build:web": "expo export --platform web --output-dir docs && node web-build.cjs"
   },
   "private": true
 }

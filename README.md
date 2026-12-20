@@ -30,3 +30,8 @@ Run **npm test** with Node 24. The tests use real SQLite in memory with a small 
 ## Next change
 
 Replace the receipt stub with an authenticated API that enforces the same UUID uniqueness on the server. That would let an agent recover synced visits after losing a phone.
+
+## Browser demo
+
+[Open Rounds](https://ayushgupta9906.github.io/rounds-offline/). The same screens use browser localStorage in place of mobile SQLite. Load the page before going offline and keep it open. Use sample data only. Rebuild with npm run build:web.
+

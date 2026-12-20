@@ -14,11 +14,11 @@ import {
 import { SafeAreaProvider, SafeAreaView } from "react-native-safe-area-context";
 import NetInfo from "@react-native-community/netinfo";
 import { registerRootComponent } from "expo";
-import { openDatabaseSync } from "expo-sqlite";
+import log from "./log";
 import { randomUUID } from "expo-crypto";
-import { openLog } from "./store";
 
-const log = openLog(openDatabaseSync("rounds.db"));
+
+
 const ink = "#123c36",
   green = "#006950",
   muted = "#536b65";
@@ -309,3 +309,4 @@ function App() {
   );
 }
 registerRootComponent(App);
+
