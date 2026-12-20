@@ -33,5 +33,5 @@ Replace the receipt stub with an authenticated API that enforces the same UUID u
 
 ## Browser demo
 
-[Open Rounds](https://ayushgupta9906.github.io/rounds-offline/). The same screens use browser localStorage in place of mobile SQLite. Load the page before going offline and keep it open. Use sample data only. Rebuild with npm run build:web.
+[Open Rounds](https://rawcdn.githack.com/ayushgupta9906/rounds-offline/1e3b7d7ec4c9282723b1206b596eb402e3a12a37/docs/index.html). The same screens use browser localStorage in place of mobile SQLite. Load the page before going offline and keep it open. Use sample data only. Rebuild with npm run build:web.
 
