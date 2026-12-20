@@ -4,7 +4,7 @@ A React Native field log built with Codex. Each visit is saved in SQLite before 
 
 ## Run on Android
 
-Use Node 24, npm and [Expo Go for SDK 54](https://expo.dev/go?sdkVersion=54&platform=android&device=true). From a fresh checkout in a terminal supporting && run
+Use Node 24, npm and [Expo Go for SDK 58](https://expo.dev/go?sdkVersion=58&platform=android&device=true). From a fresh checkout in a terminal supporting && run
 
     npm ci && npm start
 
