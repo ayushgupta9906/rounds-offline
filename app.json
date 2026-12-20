@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Rounds",
+    "slug": "rounds",
+    "version": "1.0.0",
+    "android": {
+      "package": "com.ayushgupta9906.rounds"
+    },
+    "plugins": ["expo-sqlite"]
+  }
+}

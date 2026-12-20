@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "@react-native-community/netinfo": "11.4.1",
+    "expo": "^54.0.38",
+    "expo-crypto": "~15.0.9",
+    "expo-sqlite": "~16.0.10",
+    "react": "^19.1.0",
+    "react-native": "^0.81.5",
+    "react-native-safe-area-context": "~5.6.0"
+  },
+  "name": "rounds",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start",
+    "test": "node --test store.test.js"
+  },
+  "private": true
+}
